@@ -1,0 +1,14 @@
+C:\DevIsFun\Pet\obj\Debug\net10.0\Pet.GeneratedMSBuildEditorConfig.editorconfig
+C:\DevIsFun\Pet\obj\Debug\net10.0\Pet.AssemblyInfoInputs.cache
+C:\DevIsFun\Pet\obj\Debug\net10.0\Pet.AssemblyInfo.cs
+C:\DevIsFun\Pet\obj\Debug\net10.0\Pet.csproj.CoreCompileInputs.cache
+C:\DevIsFun\Pet\bin\Debug\net10.0\Pet.exe
+C:\DevIsFun\Pet\bin\Debug\net10.0\Pet.deps.json
+C:\DevIsFun\Pet\bin\Debug\net10.0\Pet.runtimeconfig.json
+C:\DevIsFun\Pet\bin\Debug\net10.0\Pet.dll
+C:\DevIsFun\Pet\bin\Debug\net10.0\Pet.pdb
+C:\DevIsFun\Pet\obj\Debug\net10.0\Pet.dll
+C:\DevIsFun\Pet\obj\Debug\net10.0\refint\Pet.dll
+C:\DevIsFun\Pet\obj\Debug\net10.0\Pet.pdb
+C:\DevIsFun\Pet\obj\Debug\net10.0\Pet.genruntimeconfig.cache
+C:\DevIsFun\Pet\obj\Debug\net10.0\ref\Pet.dll
